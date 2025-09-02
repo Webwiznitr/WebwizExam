@@ -83,6 +83,7 @@ visual studio code .
 
 
 
-
+PS C:\Users\samadhan shende\WebwizExam\sanskarKothari> git config --global user.name "sanskarKothari"
+>> git config --global user.email "124ee0045@nitrkl.ac.in"
 
 */
